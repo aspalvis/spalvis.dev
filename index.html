@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andris Spalvis — Fullstack Developer | Riga</title>
+  <meta name="description" content="Andris Spalvis — Fullstack developer from Riga, Latvia. Building modern web applications with .NET, Angular, Next.js, PostgreSQL, and DevOps.">
+  <meta name="keywords" content="fullstack developer, Riga, Latvia, .NET, Java, Angular, Next.js, PostgreSQL, MongoDB, AWS, DevOps, AI, web development">
+  <meta name="author" content="Andris Spalvis">
+  <link rel="canonical" href="https://spalvis.cloud/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Andris Spalvis — Fullstack Developer">
+  <meta property="og:description" content="Fullstack developer from Riga building modern web applications with .NET, Angular, Next.js, and PostgreSQL.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://spalvis.cloud/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://spalvis.cloud/andris_spalvis_avatar.jpg">
+  <meta property="og:image:width" content="260">
+  <meta property="og:image:height" content="260">
+  <meta property="og:site_name" content="Andris Spalvis">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Andris Spalvis — Fullstack Developer">
+  <meta name="twitter:description" content="Fullstack developer from Riga building modern web applications with .NET, Angular, Next.js, and PostgreSQL.">
+  <meta name="twitter:image" content="https://spalvis.cloud/andris_spalvis_avatar.jpg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Andris Spalvis",
+    "jobTitle": "Fullstack Developer",
+    "url": "https://spalvis.cloud",
+    "email": "spalvis.andris@gmail.com",
+    "image": "https://spalvis.cloud/andris_spalvis_avatar.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Riga",
+      "addressCountry": "LV"
+    },
+    "knowsAbout": [".NET", "Java", "Angular", "Next.js", "PostgreSQL", "MongoDB", "AWS", "DevOps", "AI Engineering"],
+    "sameAs": [
+      "https://github.com/",
+      "https://linkedin.com/",
+      "https://gitlab.com/"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/style.css">
+
+  <script type="module" src="/src/main.ts"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo">Andris Spalvis</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="particles-area">
+    <canvas class="hero-particles" aria-hidden="true"></canvas>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-content">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1>Andris Spalvis</h1>
+        <p class="hero-title">Fullstack Developer</p>
+        <p class="hero-tagline">I build modern, scalable web applications from Riga, Latvia. Specializing in .NET, Angular, Next.js, and cloud-native solutions.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-grid">
+          <div class="about-photo">
+            <div class="photo-placeholder">
+              <img src="/andris_spalvis_avatar.jpg" alt="Photo of Andris Spalvis" width="260" height="260" loading="lazy">
+            </div>
+          </div>
+          <div class="about-text">
+            <p>I'm a fullstack developer based in <strong>Riga, Latvia</strong>, passionate about building robust and user-friendly web applications. With experience across the entire stack — from databases and APIs to polished front-end interfaces — I deliver end-to-end solutions that scale.</p>
+            <p>My daily toolkit includes <strong>.NET</strong> for backend services, <strong>Angular</strong> and <strong>Next.js</strong> for front-end development, <strong>PostgreSQL</strong> for data, and <strong>GitLab CI/CD</strong> pipelines for seamless deployments.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <!-- Skills -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <h2>Tech Stack</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-icon"><img src="/dotnet.svg" alt=".NET" width="36" height="36"></div>
+            <h3>.NET</h3>
+            <p>Building high-performance APIs and microservices with ASP.NET Core, Entity Framework, and C#.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon"><img src="/java.svg" alt="Java" width="36" height="36"></div>
+            <h3>Java</h3>
+            <p>Developing microservices and backend systems with Java 21, Spring Boot, and gRPC.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon"><img src="/angular.svg" alt="Angular" width="36" height="36"></div>
+            <h3>Angular</h3>
+            <p>Creating dynamic, component-driven single-page applications with TypeScript and RxJS.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon"><img src="/nextjs.svg" alt="Next.js" width="36" height="36"></div>
+            <h3>Next.js</h3>
+            <p>Server-side rendered and statically generated React applications with optimal performance.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon"><img src="/postgres.svg" alt="PostgreSQL" width="36" height="36"></div>
+            <h3>PostgreSQL</h3>
+            <p>Designing efficient relational databases, writing optimized queries, and managing data at scale.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon"><img src="/mongodb.svg" alt="MongoDB" width="36" height="36"></div>
+            <h3>MongoDB</h3>
+            <p>Working with document-oriented data, flexible schemas, and aggregation pipelines.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon"><img src="/aws.svg" alt="AWS" width="36" height="36"></div>
+            <h3>AWS</h3>
+            <p>Cloud infrastructure with EC2, S3, Lambda, and managed services for scalable deployments.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon"><img src="/devops.svg" alt="DevOps" width="36" height="36"></div>
+            <h3>DevOps & CI/CD</h3>
+            <p>Docker containerization, GitLab pipelines, infrastructure as code, and automated deployments.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon"><img src="/ai.svg" alt="AI Engineering" width="36" height="36"></div>
+            <h3>AI Engineering</h3>
+            <p>Leveraging AI for development productivity, building custom MCP servers, and workflow automation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="experience" id="experience">
+      <div class="container">
+        <h2>Experience</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3>DevOps Engineer / Senior Fullstack Developer</h3>
+                  <p class="timeline-company">Baltic Software Factory</p>
+                </div>
+                <span class="timeline-date">Sep 2023 — Present</span>
+              </div>
+              <p class="timeline-location">Riga, Latvia · Hybrid</p>
+              <div class="timeline-projects">
+                <div class="timeline-project">
+                  <h4>Handwave — Biometric Payment Platform</h4>
+                  <p>Building a contactless payment platform using palm print recognition. Developing microservices, API gateways, and admin portal in a 15+ service architecture with gRPC inter-service communication.</p>
+                  <ul class="project-tags">
+                    <li>Java 21</li>
+                    <li>Spring Boot</li>
+                    <li>Angular</li>
+                    <li>MongoDB</li>
+                    <li>gRPC</li>
+                    <li>AWS</li>
+                    <li>Docker</li>
+                  </ul>
+                </div>
+                <div class="timeline-project">
+                  <h4>Arei.Sudatis — Information System</h4>
+                  <p>Responsible for DevOps infrastructure setup and maintenance, CI/CD pipelines, and backend development support.</p>
+                  <ul class="project-tags">
+                    <li>DevOps</li>
+                    <li>CI/CD</li>
+                    <li>.NET Core</li>
+                  </ul>
+                </div>
+                <div class="timeline-project">
+                  <h4>LNAEP — Back-office & Front-office System</h4>
+                  <p>Developed a completely new back-office and front-office system. Provided guidance and assistance to other developers.</p>
+                  <ul class="project-tags">
+                    <li>.NET Core</li>
+                    <li>EF Core</li>
+                    <li>Angular 18</li>
+                    <li>PiranhaCMS</li>
+                    <li>PostgreSQL</li>
+                  </ul>
+                </div>
+                <div class="timeline-project">
+                  <h4>CFLA.KPS — Background Job Processing System</h4>
+                  <p>Developed a new system for background job processing. Integrated government services and supported other developers.</p>
+                  <ul class="project-tags">
+                    <li>.NET Core</li>
+                    <li>Hangfire</li>
+                    <li>Angular 17</li>
+                    <li>PostgreSQL</li>
+                  </ul>
+                </div>
+                <div class="timeline-project">
+                  <h4>IeVP-IIS2 — System Web Migration</h4>
+                  <p>Migrated the system to web-based technologies. Implemented new features, maintenance, and handled production deployments. Duration: 2+ years.</p>
+                  <ul class="project-tags">
+                    <li>.NET Framework</li>
+                    <li>AngularJS</li>
+                    <li>Oracle</li>
+                  </ul>
+                </div>
+                <div class="timeline-project">
+                  <h4>RTU.EP42 — Latvija.lv e-Service</h4>
+                  <p>Developed e-Service using LVP.MVC components. Implemented end-to-end tests with Selenium and API load testing with K6, Grafana, and InfluxDB.</p>
+                  <ul class="project-tags">
+                    <li>.NET Core</li>
+                    <li>Selenium</li>
+                    <li>K6</li>
+                    <li>Grafana</li>
+                  </ul>
+                </div>
+                <div class="timeline-project">
+                  <h4>VUIS.EP184 — Latvija.lv e-Service</h4>
+                  <p>Migrated the e-Service to .NET 8, ensuring compatibility and improved performance.</p>
+                  <ul class="project-tags">
+                    <li>.NET Core</li>
+                    <li>LVP.MVC</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3>Full-stack Developer</h3>
+                  <p class="timeline-company">Lightsoft Solutions</p>
+                </div>
+                <span class="timeline-date">May 2023 — Sep 2023</span>
+              </div>
+              <p class="timeline-location">Riga, Latvia</p>
+              <div class="timeline-projects">
+                <div class="timeline-project">
+                  <h4>IeVP-IDK — Integrated System</h4>
+                  <p>Designed system architecture, set up project infrastructure from scratch, established CI/CD pipelines, and led a team of developers.</p>
+                  <ul class="project-tags">
+                    <li>.NET Core</li>
+                    <li>Dapper</li>
+                    <li>EF Core</li>
+                    <li>Angular 17</li>
+                    <li>Oracle</li>
+                  </ul>
+                </div>
+                <div class="timeline-project">
+                  <h4>SUDAT Information System</h4>
+                  <p>Maintained the system and implemented new features.</p>
+                  <ul class="project-tags">
+                    <li>.NET Framework MVC</li>
+                    <li>SQL Server</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3>Full-stack Developer</h3>
+                  <p class="timeline-company">viaPro SIA</p>
+                </div>
+                <span class="timeline-date">Dec 2021 — May 2023</span>
+              </div>
+              <p class="timeline-location">Riga, Latvia</p>
+              <div class="timeline-projects">
+                <div class="timeline-project">
+                  <h4>E-Commerce Platform</h4>
+                  <p>Developed an e-commerce platform integrated with ERP-iScala. Built Node.js Express API for Microsoft SQL Server, and React TypeScript frontend with MobX and Material-UI.</p>
+                  <ul class="project-tags">
+                    <li>Node.js</li>
+                    <li>React</li>
+                    <li>TypeScript</li>
+                    <li>SQL Server</li>
+                    <li>MobX</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="container">
+
+        <aside class="contact-info">
+          <h2>Contact Info</h2>
+          <div class="info-card">
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <span>Riga, Latvia</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Email</span>
+              <a href="mailto:spalvis.andris@gmail.com">spalvis.andris@gmail.com</a>
+            </div>
+          </div>
+
+          <h3>Find Me Online</h3>
+          <div class="social-links">
+            <a href="https://github.com/aspalvis" target="_blank" rel="noopener noreferrer" class="social-link">
+              <span class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/andris-spalvis-75b7a0181/" target="_blank" rel="noopener noreferrer" class="social-link">
+              <span class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>
+              LinkedIn
+            </a>
+            <a href="https://gitlab.com/spalvis.andris" target="_blank" rel="noopener noreferrer" class="social-link">
+              <span class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m23.6 9.593-.033-.086L20.3.98a.851.851 0 0 0-.336-.405.865.865 0 0 0-.524-.17.862.862 0 0 0-.527.176.871.871 0 0 0-.33.41l-2.214 6.78H7.63L5.416.99a.866.866 0 0 0-.33-.41.859.859 0 0 0-1.051.175.851.851 0 0 0-.336.405L.433 9.502l-.032.086a6.066 6.066 0 0 0 2.012 7.01l.01.008.028.02 4.98 3.727 2.462 1.863 1.5 1.132a1.012 1.012 0 0 0 1.22 0l1.5-1.132 2.462-1.863 5.008-3.748.012-.01a6.068 6.068 0 0 0 2.005-7.002z"/></svg></span>
+              GitLab
+            </a>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-links">
+        <a href="https://github.com/aspalvis" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/andris-spalvis-75b7a0181/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Andris Spalvis. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
